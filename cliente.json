@@ -1,0 +1,2473 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "kopi",
+ "nombre": "KOPI · All Day Café",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "",
+ "instagram": "somoskopi",
+ "prefijoPedido": "KP",
+ "cartaQR": true,
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/kopi.svg",
+  "logoPanel": "img/kopi-crema.svg",
+  "favicon": "img/favicon.png",
+  "logoClaro": "img/kopi-crema.svg",
+  "isotipo": "img/grano.svg",
+  "colores": {
+   "fondo": "#FCF4E9",
+   "superficie": "#FFFFFF",
+   "texto": "#5C3D2C",
+   "primario": "#5C3D2C",
+   "acento": "#6E6F3B",
+   "borde": "#E6D8C2"
+  },
+  "fuentes": {
+   "titulos": "'Inter Tight', sans-serif",
+   "texto": "'Inter Tight', sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "redondeada",
+   "sombra": "suave",
+   "borde": "1.5px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": true,
+  "admin": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "07:30",
+    "20:30"
+   ]
+  ],
+  "mar": [
+   [
+    "07:30",
+    "20:30"
+   ]
+  ],
+  "mie": [
+   [
+    "07:30",
+    "20:30"
+   ]
+  ],
+  "jue": [
+   [
+    "07:30",
+    "20:30"
+   ]
+  ],
+  "vie": [
+   [
+    "07:30",
+    "20:30"
+   ]
+  ],
+  "sab": [
+   [
+    "08:00",
+    "20:30"
+   ]
+  ],
+  "dom": [
+   [
+    "08:00",
+    "20:30"
+   ]
+  ]
+ },
+ "sucursales": [
+  {
+   "id": "austria",
+   "nombre": "Barrio Norte",
+   "direccion": "Austria 2225",
+   "barrio": "Barrio Norte, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.5871639,-58.4025678",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "recoleta",
+   "nombre": "Recoleta",
+   "direccion": "Juncal 1891",
+   "barrio": "Recoleta, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.5935451,-58.3942616",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plaza-vicente-lopez",
+   "nombre": "Plaza Vicente López",
+   "direccion": "Paraná 1233",
+   "barrio": "Recoleta, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.5940049,-58.388557",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "aguero",
+   "nombre": "Agüero",
+   "direccion": "Agüero 1468",
+   "barrio": "Barrio Norte, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.5926474,-58.4081849",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "botanico",
+   "nombre": "Botánico",
+   "direccion": "Beruti 3897",
+   "barrio": "Palermo, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.583215,-58.4153862",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "parque",
+   "nombre": "Parque",
+   "direccion": "Cabello 3501",
+   "barrio": "Palermo, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.5808872,-58.4098535",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "oro",
+   "nombre": "Oro",
+   "direccion": "Güemes 4802",
+   "barrio": "Palermo, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.5803476,-58.4254032",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "villa-crespo",
+   "nombre": "Villa Crespo",
+   "direccion": "Gurruchaga 1042",
+   "barrio": "Villa Crespo, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.59332,-58.4358128",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "canitas",
+   "nombre": "Cañitas",
+   "direccion": "Báez 419",
+   "barrio": "Las Cañitas, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.5711126,-58.4324793",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "nunez",
+   "nombre": "Núñez",
+   "direccion": "Montañeses 2905",
+   "barrio": "Núñez, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.5499785,-58.4552585",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "saavedra",
+   "nombre": "Saavedra",
+   "direccion": "Ramallo 2523",
+   "barrio": "Saavedra, CABA",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.5433142,-58.474113",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "la-plata",
+   "nombre": "La Plata",
+   "direccion": "Calle 20 y 957",
+   "barrio": "La Plata",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.9277744,-57.9623037",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "paradiso",
+   "nombre": "Paradiso",
+   "direccion": "Calle 46 y 780",
+   "barrio": "La Plata",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-34.9159544,-57.9565039",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "santiago",
+   "nombre": "Santiago del Estero",
+   "direccion": "Av. Roca Sur 794",
+   "barrio": "Santiago del Estero",
+   "whatsapp": "",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=-27.7864246,-64.2548608",
+   "horarios": {
+    "lun": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mar": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "mie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "jue": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "vie": [
+     [
+      "07:30",
+      "20:30"
+     ]
+    ],
+    "sab": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ],
+    "dom": [
+     [
+      "08:00",
+      "20:30"
+     ]
+    ]
+   }
+  }
+ ],
+ "reservas": {
+  "intervaloMin": 60,
+  "duracionMin": 180,
+  "capacidad": 80,
+  "maxPersonas": 80,
+  "anticipacionMin": 4320,
+  "diasAdelante": 90,
+  "ultimoTurnoMin": 180,
+  "cerrados": [],
+  "servicios": [
+   {
+    "id": "evento",
+    "nombre": "Evento en Kopi",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue",
+     "vie",
+     "sab",
+     "dom"
+    ],
+    "tandas": [
+     {
+      "nombre": "Mañana",
+      "turnos": [
+       "09:00"
+      ],
+      "capacidad": 80
+     },
+     {
+      "nombre": "Tarde",
+      "turnos": [
+       "16:00"
+      ],
+      "capacidad": 80
+     },
+     {
+      "nombre": "Noche (con el local cerrado)",
+      "turnos": [
+       "21:00"
+      ],
+      "capacidad": 80
+     }
+    ]
+   }
+  ]
+ },
+ "pedidos": {
+  "salidas": [
+   "mercadopago",
+   "efectivo"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0,
+  "aviso": "panel",
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 10,
+   "asap": true
+  },
+  "casillas": [
+   {
+    "id": "vaso",
+    "label": "Traigo mi vaso o termo",
+    "sub": "Menos descartables",
+    "categorias": [
+     "cafe",
+     "frios",
+     "te"
+    ]
+   }
+  ]
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  },
+  "efectivo": {
+   "descuentoPct": 0
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "brunch",
+    "nombre": "All Day Brunch"
+   },
+   {
+    "id": "almuerzos",
+    "nombre": "Almuerzos"
+   },
+   {
+    "id": "fit",
+    "nombre": "Kopi Fit"
+   },
+   {
+    "id": "bakery",
+    "nombre": "Bakery"
+   },
+   {
+    "id": "tostados",
+    "nombre": "Tostados"
+   },
+   {
+    "id": "cafe",
+    "nombre": "Café"
+   },
+   {
+    "id": "frios",
+    "nombre": "Fríos y de verano"
+   },
+   {
+    "id": "te",
+    "nombre": "Té, matcha y filtrados"
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Jugos y bebidas"
+   }
+  ],
+  "productos": [
+   {
+    "id": "huevos-completos",
+    "categoria": "brunch",
+    "nombre": "Huevos Completos",
+    "descripcion": "Pan de masa madre, palta, huevos revueltos, tomates cherry confitados, dip de queso crema y oliva.",
+    "precio": 17500,
+    "foto": "img/f035-720.webp",
+    "etiquetas": [
+     "casa"
+    ],
+    "adicionales": [
+     {
+      "id": "trucha",
+      "nombre": "Trucha",
+      "precio": 7000
+     }
+    ],
+    "opciones": [
+     {
+      "id": "pan",
+      "nombre": "Pan",
+      "valores": [
+       {
+        "id": "masa-madre",
+        "nombre": "Masa madre"
+       },
+       {
+        "id": "integral",
+        "nombre": "Integral"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "avocado-toast",
+    "categoria": "brunch",
+    "nombre": "Avocado Toast",
+    "descripcion": "Pan de masa madre, mousse de palta, láminas de palta, tomates cherry confitados y huevo poché.",
+    "precio": 18900,
+    "foto": "img/f042-720.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "yoghurt-bowl",
+    "categoria": "brunch",
+    "nombre": "Yoghurt Fresh Bowl",
+    "descripcion": "Yoghurt griego sin azúcar, granola casera, frutas frescas de estación y miel.",
+    "precio": 18000,
+    "foto": "",
+    "etiquetas": [],
+    "adicionales": [
+     {
+      "id": "caju",
+      "nombre": "Pasta de cajú 100% natural",
+      "precio": 3000
+     }
+    ]
+   },
+   {
+    "id": "benedictino",
+    "categoria": "brunch",
+    "nombre": "Croissant Benedictino",
+    "descripcion": "Croissant prensado, huevo mollet, espinaca salteada, lomito y salsa holandesa.",
+    "precio": 18000,
+    "foto": "img/c-benedictino.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "honey-toast",
+    "categoria": "brunch",
+    "nombre": "Honey Toast Brûlée",
+    "descripcion": "Brioche sellado con miel, mermelada de frutos rojos, frutas de estación y crema de mascarpone.",
+    "precio": 18500,
+    "foto": "img/c-honey-toast.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "pancakes",
+    "categoria": "brunch",
+    "nombre": "Pancakes Proteicos",
+    "descripcion": "Pancakes con mascarpone y yoghurt, frutas de estación y miel. Con dip de pasta de cajú. 24 g de proteína.",
+    "precio": 15000,
+    "foto": "img/c-pancakes.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "pan-tostado",
+    "categoria": "brunch",
+    "nombre": "Pan Tostado",
+    "descripcion": "Pan de masa madre, queso crema y mermelada de frutos rojos casera.",
+    "precio": 11000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "brunch-dos",
+    "categoria": "brunch",
+    "nombre": "Brunch para dos",
+    "descripcion": "Dos cafés, dos mini jugos, un Avocado Toast o Huevos Completos, un Chipa Sandwich o Brioche de J&Q y una torta o roll a elección.",
+    "precio": 55000,
+    "foto": "img/c-brunch-dos.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "mila-gnochetti",
+    "categoria": "almuerzos",
+    "nombre": "Mila con Gnochetti",
+    "descripcion": "Milanesa de peceto, gnocchetti, manteca de salvia y parmesano.",
+    "precio": 22000,
+    "foto": "img/c-mila.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "trucha-bowl",
+    "categoria": "almuerzos",
+    "nombre": "Trucha Bowl Buenos Aires",
+    "descripcion": "Trucha ahumada, palta, arroz yamaní, rúcula, pepino y cebolla pickle, con nuestra salsa de yoghurt.",
+    "precio": 22000,
+    "foto": "img/f004-720.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "falafel-bowl",
+    "categoria": "almuerzos",
+    "nombre": "Falafel Bowl",
+    "descripcion": "Falafel, mix de lechugas, kale, cebolla pickle, boniato asado, palta y huevo mollet, con salsa de yoghurt y tahini.",
+    "precio": 19000,
+    "foto": "img/f014-720.webp",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "caesar",
+    "categoria": "almuerzos",
+    "nombre": "Ensalada Caesar",
+    "descripcion": "Pollo, mix de lechugas, nube de parmesano, crutones de masa madre y aderezo Caesar.",
+    "precio": 20000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "tarta-jyq",
+    "categoria": "almuerzos",
+    "nombre": "Tarta de Jamón y Queso",
+    "descripcion": "Sin TACC.",
+    "precio": 20000,
+    "foto": "",
+    "etiquetas": [
+     "sintacc"
+    ]
+   },
+   {
+    "id": "tarta-boniato",
+    "categoria": "almuerzos",
+    "nombre": "Tarta de Boniato y Queso Azul",
+    "descripcion": "Boniato, queso azul y cebolla morada en masa de croissant.",
+    "precio": 18900,
+    "foto": "",
+    "etiquetas": [
+     "veggie"
+    ]
+   },
+   {
+    "id": "trucha-sandwich",
+    "categoria": "almuerzos",
+    "nombre": "Trucha Sandwich",
+    "descripcion": "Trucha ahumada, pan integral, crema de yoghurt y eneldo, cebolla pickle, palta y rúcula.",
+    "precio": 23000,
+    "foto": "img/c-trucha-sandwich.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "sandwich-melt",
+    "categoria": "almuerzos",
+    "nombre": "Sandwich Melt",
+    "descripcion": "Carne desmechada, pan brioche, mix de quesos y mostaza dijon.",
+    "precio": 22000,
+    "foto": "img/f011-720.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "sandwich-pollo",
+    "categoria": "almuerzos",
+    "nombre": "Sandwich de Pollo",
+    "descripcion": "Pollo desmechado, pan integral, mousse de palta, ciboulette, queso tybo y tomate.",
+    "precio": 22000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "chipa-pollo",
+    "categoria": "almuerzos",
+    "nombre": "Chipa Sandwich de Pollo",
+    "descripcion": "Pollo desmechado, tapa de chipa, mousse de palta, tomate, lomito y queso.",
+    "precio": 22000,
+    "foto": "",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "wrap-caesar",
+    "categoria": "almuerzos",
+    "nombre": "Wrap de Pollo Caesar",
+    "descripcion": "Pollo, lechuga, aderezo Caesar y queso tybo.",
+    "precio": 21000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "papas",
+    "categoria": "almuerzos",
+    "nombre": "Porción de Papas",
+    "descripcion": "Papas fritas con sazonado KOPI y nube de parmesano.",
+    "precio": 9000,
+    "foto": "img/f007-720.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "pomelada-colageno",
+    "categoria": "fit",
+    "nombre": "Pomelada de Colágeno",
+    "descripcion": "Péptidos de colágeno bioactivo I y III, CoQ10 y biotina.",
+    "precio": 8000,
+    "foto": "img/c-pomelada-colageno.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "energy-boost",
+    "categoria": "fit",
+    "nombre": "Limonada Energy Boost",
+    "descripcion": "Ginseng, açaí, té verde y antioxidantes.",
+    "precio": 8000,
+    "foto": "img/c-limonada.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "berry-protein",
+    "categoria": "fit",
+    "nombre": "Berry Protein",
+    "descripcion": "Arándanos, leche de almendras, mantequilla de maní y súper proteína. 21 g de proteína.",
+    "precio": 8900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "banana-protein",
+    "categoria": "fit",
+    "nombre": "Power Banana Protein",
+    "descripcion": "Banana, leche de almendras, mantequilla de maní y súper proteína. 21 g de proteína.",
+    "precio": 8900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "alfajor-keto",
+    "categoria": "fit",
+    "nombre": "Alfajor Keto",
+    "descripcion": "Masa de harina de almendras, dulce de leche sin azúcar y chocolate sin azúcar al 80%.",
+    "precio": 7500,
+    "foto": "img/f015-720.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "cono-fit",
+    "categoria": "fit",
+    "nombre": "Cono Fit Pistacho",
+    "descripcion": "Base de harina de almendras, dulce de leche sin azúcar, pasta de pistacho casera y chocolate al 80%.",
+    "precio": 8200,
+    "foto": "img/f002-720.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "cookie-frutos",
+    "categoria": "fit",
+    "nombre": "Cookie Frutos Rojos",
+    "descripcion": "Proteína de frutos rojos, banana, avena y pasta de pistacho casera sin azúcar.",
+    "precio": 8000,
+    "foto": "img/c-cookie-frutos.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "bocadito-fit",
+    "categoria": "fit",
+    "nombre": "Bocadito Fit",
+    "descripcion": "Base de pasta de maní, dulce de leche sin azúcar, chocolate al 80% y sal en escamas.",
+    "precio": 7900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "barra",
+    "categoria": "fit",
+    "nombre": "Barra",
+    "descripcion": "Coco y dulce de leche, avellanas, cacao con almendras y sal marina, o arándanos. 23 g de proteína.",
+    "precio": 5500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "chipa-trufado",
+    "categoria": "bakery",
+    "nombre": "Chipa Trufado",
+    "descripcion": "Edición limitada.",
+    "precio": 9900,
+    "foto": "img/c-chipa-trufado.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "chipa",
+    "categoria": "bakery",
+    "nombre": "Chipa",
+    "descripcion": "",
+    "precio": 7900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pan-suizo",
+    "categoria": "bakery",
+    "nombre": "Pan Suizo",
+    "descripcion": "Laminado relleno con lomito y queso tybo.",
+    "precio": 14500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "palito-queso",
+    "categoria": "bakery",
+    "nombre": "Palito de Queso",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "croissant",
+    "categoria": "bakery",
+    "nombre": "Croissant",
+    "descripcion": "",
+    "precio": 5000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "medialuna",
+    "categoria": "bakery",
+    "nombre": "Medialuna",
+    "descripcion": "",
+    "precio": 4000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "roll-canela",
+    "categoria": "bakery",
+    "nombre": "Roll de Canela",
+    "descripcion": "Cinnamon roll estilo New York.",
+    "precio": 12900,
+    "foto": "img/f012-720.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "roll-pistacho",
+    "categoria": "bakery",
+    "nombre": "Roll de Pistacho",
+    "descripcion": "Estilo New York, cremoso y full pistacho.",
+    "precio": 13900,
+    "foto": "img/f017-720.webp",
+    "etiquetas": [
+     "nuevo",
+     "casa"
+    ]
+   },
+   {
+    "id": "financier",
+    "categoria": "bakery",
+    "nombre": "Financier",
+    "descripcion": "Harina de pistacho, frambuesas y avena.",
+    "precio": 7900,
+    "foto": "",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "churro-choco",
+    "categoria": "bakery",
+    "nombre": "Churro de Chocolate",
+    "descripcion": "",
+    "precio": 9900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "danesa-banoffee",
+    "categoria": "bakery",
+    "nombre": "Danesa Banoffee",
+    "descripcion": "",
+    "precio": 12500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "alfajor-almendras",
+    "categoria": "bakery",
+    "nombre": "Alfajor de Almendras",
+    "descripcion": "",
+    "precio": 8900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "alfajor-pistacho",
+    "categoria": "bakery",
+    "nombre": "Alfajor de Pistacho",
+    "descripcion": "",
+    "precio": 12900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "key-lime",
+    "categoria": "bakery",
+    "nombre": "Torta Key Lime",
+    "descripcion": "",
+    "precio": 16000,
+    "foto": "img/f053-720.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "torta-carrot",
+    "categoria": "bakery",
+    "nombre": "Torta Carrot",
+    "descripcion": "",
+    "precio": 15500,
+    "foto": "img/f013-720.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "vasca-pistacho",
+    "categoria": "bakery",
+    "nombre": "Cheesecake Vasca Pistacho",
+    "descripcion": "",
+    "precio": 17000,
+    "foto": "img/f006-720.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "budin-carrot",
+    "categoria": "bakery",
+    "nombre": "Budín Carrot",
+    "descripcion": "",
+    "precio": 8500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cookie-nutella",
+    "categoria": "bakery",
+    "nombre": "Cookie Chocolate & Nutella",
+    "descripcion": "",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cookie-red-velvet",
+    "categoria": "bakery",
+    "nombre": "Cookie Red Velvet",
+    "descripcion": "",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cookie-salted",
+    "categoria": "bakery",
+    "nombre": "Cookie Salted Caramel",
+    "descripcion": "",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "chipa-sandwich",
+    "categoria": "tostados",
+    "nombre": "Chipa Sandwich",
+    "descripcion": "Chipa, jamón y queso.",
+    "precio": 17000,
+    "foto": "img/c-chipa-sandwich.webp",
+    "etiquetas": [],
+    "adicionales": [
+     {
+      "id": "palta",
+      "nombre": "Palta",
+      "precio": 3500
+     }
+    ]
+   },
+   {
+    "id": "jyq",
+    "categoria": "tostados",
+    "nombre": "Sandwich de Jamón y Queso",
+    "descripcion": "En pan integral o brioche.",
+    "precio": 16500,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "integral",
+      "nombre": "Pan integral",
+      "precio": 16500
+     },
+     {
+      "id": "brioche",
+      "nombre": "Pan brioche",
+      "precio": 17000
+     }
+    ],
+    "adicionales": [
+     {
+      "id": "tomate",
+      "nombre": "Tomate",
+      "precio": 1000
+     }
+    ]
+   },
+   {
+    "id": "laminados",
+    "categoria": "tostados",
+    "nombre": "Laminados de Jamón y Queso",
+    "descripcion": "En medialuna o croissant.",
+    "precio": 8500,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "medialuna",
+      "nombre": "Medialuna",
+      "precio": 8500
+     },
+     {
+      "id": "croissant",
+      "nombre": "Croissant",
+      "precio": 9900
+     }
+    ]
+   },
+   {
+    "id": "mbeju",
+    "categoria": "tostados",
+    "nombre": "Mbejú Relleno",
+    "descripcion": "¡Consultá nuestras opciones!",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": [
+     "sintacc",
+     "nuevo"
+    ]
+   },
+   {
+    "id": "ristretto",
+    "categoria": "cafe",
+    "nombre": "Ristretto",
+    "descripcion": "",
+    "precio": 4700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "espresso",
+    "categoria": "cafe",
+    "nombre": "Espresso / Lungo",
+    "descripcion": "",
+    "precio": 4700,
+    "foto": "img/c-cafe.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "doppio",
+    "categoria": "cafe",
+    "nombre": "Doppio",
+    "descripcion": "",
+    "precio": 4700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "americano",
+    "categoria": "cafe",
+    "nombre": "Americano",
+    "descripcion": "",
+    "precio": 5700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "latte",
+    "categoria": "cafe",
+    "nombre": "Latte",
+    "descripcion": "",
+    "precio": 6500,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 6500
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 7500
+     }
+    ]
+   },
+   {
+    "id": "flat-white",
+    "categoria": "cafe",
+    "nombre": "Flat White",
+    "descripcion": "Doble shot.",
+    "precio": 6700,
+    "foto": "img/f037-720.webp",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cortado",
+    "categoria": "cafe",
+    "nombre": "Cortado",
+    "descripcion": "",
+    "precio": 5500,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "magic",
+    "categoria": "cafe",
+    "nombre": "Magic",
+    "descripcion": "Doble shot.",
+    "precio": 6200,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "latte-sweet",
+    "categoria": "cafe",
+    "nombre": "Latte Sweet",
+    "descripcion": "Elegí entre vainilla o caramelo.",
+    "precio": 6800,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 6800
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 7800
+     }
+    ]
+   },
+   {
+    "id": "pistacho-latte",
+    "categoria": "cafe",
+    "nombre": "Pistacho Latte",
+    "descripcion": "",
+    "precio": 7900,
+    "foto": "",
+    "etiquetas": [
+     "casa"
+    ],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 7900
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 8900
+     }
+    ]
+   },
+   {
+    "id": "capuccino",
+    "categoria": "cafe",
+    "nombre": "Capuccino",
+    "descripcion": "",
+    "precio": 6500,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 6500
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 7500
+     }
+    ]
+   },
+   {
+    "id": "macchiato",
+    "categoria": "cafe",
+    "nombre": "Macchiato",
+    "descripcion": "",
+    "precio": 5300,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 5300
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 5900
+     }
+    ]
+   },
+   {
+    "id": "latte-macchiato",
+    "categoria": "cafe",
+    "nombre": "Latte Macchiato",
+    "descripcion": "",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 6000
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 7000
+     }
+    ]
+   },
+   {
+    "id": "nute-latte",
+    "categoria": "cafe",
+    "nombre": "Nute Latte",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 7500
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 8500
+     }
+    ]
+   },
+   {
+    "id": "mokaccino",
+    "categoria": "cafe",
+    "nombre": "Mokaccino",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 7500
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 8500
+     }
+    ]
+   },
+   {
+    "id": "chocolatada",
+    "categoria": "cafe",
+    "nombre": "Chocolatada",
+    "descripcion": "",
+    "precio": 5200,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 5200
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 6200
+     }
+    ]
+   },
+   {
+    "id": "orange-tonic",
+    "categoria": "frios",
+    "nombre": "Espresso Orange Tonic",
+    "descripcion": "Café, tónica y naranja.",
+    "precio": 8500,
+    "foto": "img/c-orange-tonic.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "maracuya-matcha",
+    "categoria": "frios",
+    "nombre": "Iced Maracuyá Matcha Latte",
+    "descripcion": "Matcha ceremonial Gyoto, leche y reducción artesanal de maracuyá.",
+    "precio": 10500,
+    "foto": "img/c-maracuya-matcha.webp",
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "iced-flat-white",
+    "categoria": "frios",
+    "nombre": "Iced Flat White",
+    "descripcion": "",
+    "precio": 7300,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "iced-latte",
+    "categoria": "frios",
+    "nombre": "Iced Latte",
+    "descripcion": "",
+    "precio": 7200,
+    "foto": "img/c-iced-latte.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "iced-latte-sweet",
+    "categoria": "frios",
+    "nombre": "Iced Latte Sweet",
+    "descripcion": "Elegí entre vainilla o caramelo.",
+    "precio": 7300,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "iced-americano",
+    "categoria": "frios",
+    "nombre": "Iced Americano",
+    "descripcion": "",
+    "precio": 6500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "iced-matcha",
+    "categoria": "frios",
+    "nombre": "Iced Matcha Latte",
+    "descripcion": "Matcha ceremonial Gyoto y leche.",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "iced-nutella",
+    "categoria": "frios",
+    "nombre": "Iced Nutella Latte",
+    "descripcion": "",
+    "precio": 7900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "iced-moka",
+    "categoria": "frios",
+    "nombre": "Iced Moka",
+    "descripcion": "",
+    "precio": 7900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "iced-pistacho",
+    "categoria": "frios",
+    "nombre": "Iced Pistacho Latte",
+    "descripcion": "",
+    "precio": 7900,
+    "foto": "img/f041-720.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "cold-brew",
+    "categoria": "frios",
+    "nombre": "Cold Brew",
+    "descripcion": "",
+    "precio": 6500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "matcha-latte",
+    "categoria": "te",
+    "nombre": "Matcha Latte",
+    "descripcion": "Matcha ceremonial Gyoto.",
+    "precio": 9000,
+    "foto": "img/f020-720.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "reg",
+      "nombre": "Regular",
+      "precio": 9000
+     },
+     {
+      "id": "xl",
+      "nombre": "XL",
+      "precio": 10000
+     }
+    ],
+    "opciones": [
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "entera",
+        "nombre": "Entera"
+       },
+       {
+        "id": "descremada",
+        "nombre": "Descremada"
+       },
+       {
+        "id": "almendras",
+        "nombre": "Almendras casera de Kopi"
+       },
+       {
+        "id": "deslactosada",
+        "nombre": "Deslactosada"
+       },
+       {
+        "id": "avena",
+        "nombre": "Avena Oatly"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chai-latte",
+    "categoria": "te",
+    "nombre": "Chai Latte",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "iced-chai",
+    "categoria": "te",
+    "nombre": "Iced Chai Latte",
+    "descripcion": "",
+    "precio": 7900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "aeropress",
+    "categoria": "te",
+    "nombre": "Aeropress",
+    "descripcion": "",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "chemex",
+    "categoria": "te",
+    "nombre": "Chemex",
+    "descripcion": "Para dos o para cuatro.",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "x2",
+      "nombre": "Para 2",
+      "precio": 9000
+     },
+     {
+      "id": "x4",
+      "nombre": "Para 4",
+      "precio": 13000
+     }
+    ]
+   },
+   {
+    "id": "v60",
+    "categoria": "te",
+    "nombre": "V60",
+    "descripcion": "Para dos o para cuatro.",
+    "precio": 9000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "x2",
+      "nombre": "Para 2",
+      "precio": 9000
+     },
+     {
+      "id": "x4",
+      "nombre": "Para 4",
+      "precio": 13000
+     }
+    ]
+   },
+   {
+    "id": "prensa",
+    "categoria": "te",
+    "nombre": "Prensa Francesa",
+    "descripcion": "Para dos o para cuatro.",
+    "precio": 8000,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "x2",
+      "nombre": "Para 2",
+      "precio": 8000
+     },
+     {
+      "id": "x4",
+      "nombre": "Para 4",
+      "precio": 12000
+     }
+    ]
+   },
+   {
+    "id": "kopi-classic",
+    "categoria": "te",
+    "nombre": "KOPI Classic",
+    "descripcion": "Té negro: blend de India, Ceylon y China. Creado por Inés Bertón para KOPI.",
+    "precio": 7500,
+    "foto": "img/c-blends.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "kopi-chai",
+    "categoria": "te",
+    "nombre": "KOPI Chai",
+    "descripcion": "Té negro con manzanas asadas, canela, avellanas, almendras, miel y jengibre.",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "kopi-calm",
+    "categoria": "te",
+    "nombre": "KOPI Calm",
+    "descripcion": "Infusión de clementinas del norte de Italia, naranja, rosa mosqueta y manzanas.",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "frutilla-banana",
+    "categoria": "bebidas",
+    "nombre": "Smoothie Frutilla + Banana",
+    "descripcion": "",
+    "precio": 8500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "maracuya-naranja",
+    "categoria": "bebidas",
+    "nombre": "Smoothie Maracuyá + Naranja",
+    "descripcion": "",
+    "precio": 8500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "limonada",
+    "categoria": "bebidas",
+    "nombre": "Limonada",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "img/c-limonada.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "pomelada",
+    "categoria": "bebidas",
+    "nombre": "Pomelada",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "img/c-pomelada.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "jugo-naranja",
+    "categoria": "bebidas",
+    "nombre": "Jugo de Naranja",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "agua",
+    "categoria": "bebidas",
+    "nombre": "Agua con o sin gas",
+    "descripcion": "",
+    "precio": 4000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "gaseosa",
+    "categoria": "bebidas",
+    "nombre": "Gaseosas",
+    "descripcion": "",
+    "precio": 5000,
+    "foto": "",
+    "etiquetas": []
+   }
+  ]
+ },
+ "textos": {
+  "tuPedido": "Tu antojo",
+  "verPedido": "Ver tu antojo",
+  "reservar": "Pedí tu evento",
+  "reservarMesa": "Pedí tu evento en Kopi",
+  "porEfectivoSubSin": "Pagás en el mostrador cuando lo retirás"
+ }
+}
